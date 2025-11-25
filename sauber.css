@@ -1,0 +1,47 @@
+/* =========================================
+   Sauber CSS Framework — Runtime v3
+   Author: Samanyu
+   ========================================= */
+
+/* --------- Root Defaults (Breakpoints) --------- */
+:root {
+  --sauber-breakpoint-sm: 576px;
+  --sauber-breakpoint-md: 768px;
+  --sauber-breakpoint-lg: 992px;
+  --sauber-breakpoint-xl: 1200px;
+}
+
+/* --------- Reset --------- */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* --------- Responsive Helpers --------- */
+.sauber-hidden { display: none !important; }
+
+@media (min-width: var(--sauber-breakpoint-sm)) {
+  .sauber-sm-visible { display: block !important; }
+}
+@media (min-width: var(--sauber-breakpoint-md)) {
+  .sauber-md-visible { display: block !important; }
+}
+@media (min-width: var(--sauber-breakpoint-lg)) {
+  .sauber-lg-visible { display: block !important; }
+}
+
+/* --------- Fade animation (optional) ---------- */
+.sauber-alert-hide {
+  animation: fadeOut 0.3s forwards ease-in-out;
+}
+
+@keyframes fadeOut {
+  from { opacity: 1; transform: scale(1); }
+  to { opacity: 0; transform: scale(0.95); }
+}
+
+
+
+/* THIS FILE ONLY PROVIDES RESET + HELPERS */
+/* SAUBER MAGIC IS IN sauber.js (runtime utilities) */
